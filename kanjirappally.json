@@ -1,0 +1,672 @@
+[
+  {
+    "name": "Robin",
+    "time": "04:45 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:48 AM",
+    "destination": "Guruvayur"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "05:00 AM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "05:22 AM",
+    "destination": "Palakkadu"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "05:30 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "05:30 AM",
+    "destination": "Thrissur"
+  },
+  {
+    "name": "Ourlady",
+    "time": "05:35 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Robin",
+    "time": "05:41 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (Swift)",
+    "time": "05:44 AM",
+    "destination": "Perunthalmanna"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:05 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "06:11 AM",
+    "destination": "Palakkadu"
+  },
+  {
+    "name": "KSRTC",
+    "time": "06:25 AM",
+    "destination": "High Court"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:34 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "06:35 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:38 AM",
+    "destination": "Kattapana"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "06:45 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "LMS",
+    "time": "06:45 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "Angel",
+    "time": "06:55 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Archana",
+    "time": "07:00 AM",
+    "destination": "Pala (Thampalakadu)"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "07:08 AM",
+    "destination": "Ernakulam"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "07:10 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "07:20 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "07:26 AM",
+    "destination": "Kattapana"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "07:26 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Sree Sivan",
+    "time": "07:30 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "07:38 AM",
+    "destination": "Erattupetta (Pala)"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "07:46 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "07:50 AM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "Ameen",
+    "time": "07:56 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "ST. Jude",
+    "time": "08:08 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:10 AM",
+    "destination": "Thrissur"
+  },
+  {
+    "name": "Thomson",
+    "time": "08:13 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Alfiya",
+    "time": "08:19 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:22 AM",
+    "destination": "Kumily"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "08:26 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:27 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "08:30 AM",
+    "destination": "Palakkadu"
+  },
+  {
+    "name": "SERA",
+    "time": "08:35 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "08:38 AM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "Boeing",
+    "time": "08:44 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:55 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "09:00 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "09:04 AM",
+    "destination": "Mananthavadi"
+  },
+  {
+    "name": "Harisree",
+    "time": "09:10 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "09:10 AM",
+    "destination": "Aluva"
+  },
+  {
+    "name": "KSRTC",
+    "time": "09:21 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "09:32 AM",
+    "destination": "Kumily"
+  },
+  {
+    "name": "Angel",
+    "time": "09:32 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Lincoln",
+    "time": "09:33 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "09:52 AM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "9:57 AM",
+    "destination": "Mundakayam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "10:05 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Thomson Travels",
+    "time": "10:10 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "10:15 AM",
+    "destination": "Kattapana"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "10:20 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Shaji's",
+    "time": "10:26 AM",
+    "destination": "Erattupetta"
+  },
+  {
+    "name": "Thyparambil (LS)",
+    "time": "10:31 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "10:33 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "10:43 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Archana",
+    "time": "10:47 AM",
+    "destination": "Pala (Thampalakadu)"
+  },
+  {
+    "name": "Maranatha",
+    "time": "10:50 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "SERA",
+    "time": "11:10 AM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Maranatha",
+    "time": "11:20 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "11:25 AM",
+    "destination": "Nedumkandam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "11:35 AM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Sancia",
+    "time": "11:40 AM",
+    "destination": "Kanjirappally"
+  },
+  {
+    "name": "Ourlady",
+    "time": "11:45 AM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Angel",
+    "time": "12:00 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "P.T. Motors",
+    "time": "12:08 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "12:18 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "12:20 PM",
+    "destination": "Erattupetta"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "12:27 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "12:34 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "12:42 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "12:55 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "12:58 PM",
+    "destination": "Thrissur"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "01:11 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "01:22 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "01:31 PM",
+    "destination": "Thrissur"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "01:34 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Alfiya",
+    "time": "01:41 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "01:50 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Ameen",
+    "time": "02:00 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "02:08 PM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "02:20 PM",
+    "destination": "Thrissur"
+  },
+  {
+    "name": "KSRTC",
+    "time": "02:22 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Angel",
+    "time": "02:30 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Thomson",
+    "time": "02:43 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "ST. Jude",
+    "time": "02:50 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Archana",
+    "time": "02:55 PM",
+    "destination": "Pala (Thampalakadu)"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "03:05 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Boeing",
+    "time": "03:10 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC",
+    "time": "03:15 PM",
+    "destination": "Kanjirappally"
+  },
+  {
+    "name": "Shaji's",
+    "time": "03:22 PM",
+    "destination": "Erattupetta"
+  },
+  {
+    "name": "SERA",
+    "time": "03:28 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Sree Sivan",
+    "time": "03:33 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "03:38 PM",
+    "destination": "Vyttila"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "03:40 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Lincoln",
+    "time": "03:42 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Alfiya",
+    "time": "03:50 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Thyparambil (LS)",
+    "time": "03:55 PM",
+    "destination": "Erattupetta"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "04:13 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "04:15 PM",
+    "destination": "Kozhikode"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "04:15 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Ourlady",
+    "time": "04:16 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (Swift)",
+    "time": "04:18 PM",
+    "destination": "Mysoor (Banglore)"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "04:25 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "04:33 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "04:43 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:54 PM",
+    "destination": "Nilambur"
+  },
+  {
+    "name": "KSRTC",
+    "time": "04:55 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Angel",
+    "time": "04:56 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Thomson Travels",
+    "time": "05:10 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "ST. Sebastian",
+    "time": "05:15 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "Harisree",
+    "time": "05:18 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC",
+    "time": "05:32 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "Boeing",
+    "time": "05:45 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "05:48 PM",
+    "destination": "Sulthan Batheri"
+  },
+  {
+    "name": "Maranatha",
+    "time": "06:00 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "06:20 PM",
+    "destination": "Mananthavadi"
+  },
+  {
+    "name": "Maranatha",
+    "time": "06:22 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:23 PM",
+    "destination": "Erattupetta"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "06:27 PM",
+    "destination": "Kanjirappally"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:32 PM",
+    "destination": "Mananthavadi"
+  },
+  {
+    "name": "Maranatha",
+    "time": "06:49 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:54 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "06:57 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "07:20 PM",
+    "destination": "Ponkunnam"
+  },
+  {
+    "name": "P.T. Motors",
+    "time": "07:28 PM",
+    "destination": "Kottayam"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "07:45 PM",
+    "destination": "Kattapana"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "08:18 PM",
+    "destination": "Pala"
+  },
+  {
+    "name": "KSRTC (SFP)",
+    "time": "08:30 PM",
+    "destination": "Kumily"
+  },
+  {
+    "name": "KSRTC (Swift)",
+    "time": "08:46 PM",
+    "destination": "Kannur"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "09:07 PM",
+    "destination": "Moolamattam"
+  }
+]

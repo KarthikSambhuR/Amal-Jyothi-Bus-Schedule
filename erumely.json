@@ -1,0 +1,657 @@
+[
+  {
+    "name": "KSRTC (FP)",
+    "time": "5:15 AM",
+    "destination": "Adoor"
+  },
+  {
+    "name": "KSRTC",
+    "time": "5:48 AM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "KSRTC",
+    "time": "6:11 AM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "KSRTC",
+    "time": "6:20 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "6:30 AM",
+    "destination": "Kottarakara"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "6:37 AM",
+    "destination": "Punalur"
+  },
+  {
+    "name": "Boeing",
+    "time": "6:50 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "6:55 AM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "St. Antony's",
+    "time": "7:26 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Shaji's",
+    "time": "7:44 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "7:53 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "8:00 AM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "Angel",
+    "time": "8:07 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "8:20 AM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "Thomson Travels",
+    "time": "8:27 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "8:33 AM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "8:40 AM",
+    "destination": "Thenkashi"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "8:47 AM",
+    "destination": "Seethathodu"
+  },
+  {
+    "name": "Maranatha",
+    "time": "8:50 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "9:04 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "9:15 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "9:27 AM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "Maranatha",
+    "time": "9:28 AM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "SERA",
+    "time": "9:40 AM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Alfiya",
+    "time": "9:50 AM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "P.T Motors",
+    "time": "9:52 AM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "10:08 AM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "Archana",
+    "time": "10:10 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "10:13 AM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "10:18 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Ourlady",
+    "time": "10:23 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "10:32 AM",
+    "destination": "Pambavalley"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "10:40 AM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "10:43 AM",
+    "destination": "Mannadishala"
+  },
+  {
+    "name": "Angel",
+    "time": "10:52 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "11:06 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "11:13 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "11:21 AM",
+    "destination": "Angevalley"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "11:35 AM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "11:45 AM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "11:55 AM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "St.Jude",
+    "time": "12:05 PM",
+    "destination": "Pambavalley"
+  },
+  {
+    "name": "Thomson Travels",
+    "time": "12:14 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "Alfiya",
+    "time": "12:22 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Sancia",
+    "time": "12:27 PM",
+    "destination": "Ranni"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "12:27 PM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "Ameen",
+    "time": "12:33 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Boeing",
+    "time": "12:44 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "12:45 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "12:47 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Sree Sivan",
+    "time": "12:55 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Shaji's",
+    "time": "01:11 PM",
+    "destination": "Pambavalley"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "01:15 PM",
+    "destination": "Angevalley"
+  },
+  {
+    "name": "Angel",
+    "time": "01:25 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Harisree",
+    "time": "01:31 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "01:39 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "KSRTC",
+    "time": "01:44 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "01:55 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Lincon",
+    "time": "02:04 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "02:05 PM",
+    "destination": "Varkala"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "02:14 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Archana",
+    "time": "02:15 PM",
+    "destination": "Kooramthook"
+  },
+  {
+    "name": "Thomson Travels",
+    "time": "02:25 PM",
+    "destination": "Chathenthara"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "02:27 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "Maranatha",
+    "time": "02:50 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "ST.Sebastian",
+    "time": "02:54 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "02:55 PM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "Maranatha",
+    "time": "03:00 PM",
+    "destination": "Pambavalley"
+  },
+  {
+    "name": "Alfiya",
+    "time": "03:08 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "03:15 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "03:18 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "03:27 PM",
+    "destination": "Kollam"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "03:30 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Ourlady",
+    "time": "03:35 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "03:44 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "03:44 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "03:54 PM",
+    "destination": "Punalur"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "03:54 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "04:00 PM",
+    "destination": "Kurumbanmoozhy"
+  },
+  {
+    "name": "Angel",
+    "time": "04:10 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:10 PM",
+    "destination": "Thenkashi"
+  },
+  {
+    "name": "KSRTC",
+    "time": "04:17 PM",
+    "destination": "Naranamthodu"
+  },
+  {
+    "name": "Boeing",
+    "time": "04:33 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:33 PM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "KSRTC",
+    "time": "04:38 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:40 PM",
+    "destination": "Kottarakara"
+  },
+  {
+    "name": "Robin (SF Delux)",
+    "time": "04:45 PM",
+    "destination": "Ranni"
+  },
+  {
+    "name": "Maranatha",
+    "time": "04:49 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "04:53 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "SERA",
+    "time": "04:55 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "KSRTC (AC-SF Premium)",
+    "time": "04:58 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "05:07 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "05:25 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "ST. Antony's",
+    "time": "05:25 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "05:26 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Alfiya",
+    "time": "05:35 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "Thyparambil",
+    "time": "05:50 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "P.T Motors",
+    "time": "06:00 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:08 PM",
+    "destination": "Mukkuttuthara"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:10 PM",
+    "destination": "Kottarakara"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "06:15 PM",
+    "destination": "Angevalley"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:22 PM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "06:25 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "Lakshmi",
+    "time": "06:30 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "St.Jude",
+    "time": "06:35 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "06:45 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:47 PM",
+    "destination": "Ranni"
+  },
+  {
+    "name": "Angel",
+    "time": "06:48 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Ameen",
+    "time": "06:50 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "06:57 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "07:00 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Archana",
+    "time": "07:00 PM",
+    "destination": "Kooramthook"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "07:06 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "07:08 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Thomson",
+    "time": "07:09 PM",
+    "destination": "Vechoochira"
+  },
+  {
+    "name": "Kootarappally",
+    "time": "07:15 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "LMS",
+    "time": "07:22 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "Lincon",
+    "time": "07:30 PM",
+    "destination": "Pambavalley"
+  },
+  {
+    "name": "Fazoor Motors",
+    "time": "07:37 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "07:37 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "07:40 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "07:40 PM",
+    "destination": "Pathanamthitta"
+  },
+  {
+    "name": "KSRTC (SF)",
+    "time": "07:44 PM",
+    "destination": "Thiruvananthapuram"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "07:57 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:04 PM",
+    "destination": "Ranni"
+  },
+  {
+    "name": "Sree Sivan",
+    "time": "08:13 PM",
+    "destination": "Thulappally"
+  },
+  {
+    "name": "KSRTC (FP)",
+    "time": "08:15 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Ourlady",
+    "time": "08:27 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Tuttu Motors",
+    "time": "08:37 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "KSRTC",
+    "time": "08:55 PM",
+    "destination": "Erumely"
+  },
+  {
+    "name": "Harisree",
+    "time": "09:10 PM",
+    "destination": "Thulappally"
+  }
+]
